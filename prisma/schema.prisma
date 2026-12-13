@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// Каталог материалов «AI Копилка»
+model Material {
+  id          Int      @id @default(autoincrement())
+  slug        String   @unique
+  title       String
+  description String
+  category    String // skills | agents | api | local | models | courses | promo
+  type        String // гайд | обзор | сравнение | разбор | курс | оффер | инструмент
+  difficulty  String // новичок | средний | продвинутый
+  readingTime Int // минуты
+  featured    Boolean  @default(false)
+  dateAdded   String // YYYY-MM-DD
+  tags        String   @default("[]") // JSON-массив строк
+  content     String // markdown-тело материала
+  wordCount   Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([category])
+}

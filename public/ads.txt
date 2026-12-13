@@ -1,0 +1,7 @@
+# AI Копилка — ads.txt (https://aikopilka.pp.ua/ads.txt)
+#
+# Пока заявка в Google AdSense не одобрена, файл намеренно без записей.
+# После одобрения замените pub-XXXXXXXXXXXXXXXX на ваш ID издателя
+# (AdSense → Настройки → Сведения об аккаунте) и уберите решётку:
+#
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

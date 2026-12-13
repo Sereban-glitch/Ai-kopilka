@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Копилка — каталог материалов по ИИ</title>
+    <link>https://aikopilka.pp.ua</link>
+    <description>Бесплатные практические материалы об ИИ-агентах, кодинге, API и локальных моделях.</description>
+    <language>ru</language>
+    <lastBuildDate>Fri, 27 Nov 2026 17:50:08 GMT</lastBuildDate>
+    <atom:link href="https://aikopilka.pp.ua/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Бесплатный домен .BOND/.CYOU на год: проверяем схему из Telegram</title>
+      <link>https://aikopilka.pp.ua/material/free-domain-bond-cyou</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/free-domain-bond-cyou</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Домен на первый год без карты: промокод из Discord-сообществ регистратора NicNames. Что подтверждено живыми проверками, сколько стоит продление на второй год и какие подводные камни.</description>
+    </item>
+    <item>
+      <title>Бесплатный домен .pp.ua и хостинг Cloudflare Pages: сайт в интернете за 0 ₴</title>
+      <link>https://aikopilka.pp.ua/material/free-domain-ppua-cloudflare-pages</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/free-domain-ppua-cloudflare-pages</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Как поставить статический сайт на собственный домен с HTTPS бесплатно и без банковской карты: украинская зона .pp.ua плюс Cloudflare Pages. Проверено вживую на нашем собственном каталоге.</description>
+    </item>
+    <item>
+      <title>Бесплатный домен, хостинг и HTTPS: рабочая связка FreeDNS и Surge</title>
+      <link>https://aikopilka.pp.ua/material/free-hosting-freedns-surge</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/free-hosting-freedns-surge</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Как поставить сайт на собственный бесплатный адрес с автоматическим HTTPS: публичные зоны afraid.org плюс статический хостинг surge.sh. Проверено вживую на нашем собственном каталоге.</description>
+    </item>
+    <item>
+      <title>Телеметрия и стоимость агентов: считаем токены на задачу</title>
+      <link>https://aikopilka.pp.ua/material/agent-cost-telemetry</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/agent-cost-telemetry</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Как измерять реальную стоимость задач агента: ccusage и /cost, статистика OpenRouter, бюджеты LiteLLM, честные диапазоны цен на типы задач и приёмы экономии от компактизации до кэширования промптов.</description>
+    </item>
+    <item>
+      <title>Учёт расходов по API-ключам: трекеры и бюджеты</title>
+      <link>https://aikopilka.pp.ua/material/api-cost-tracking</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/api-cost-tracking</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как держать LLM-расходы под контролем: лимиты на ключах OpenRouter, ccusage для агентных CLI, бюджеты LiteLLM и самописный учёт по usage-полям ответов — с кодом и алертами.</description>
+    </item>
+    <item>
+      <title>OpenClaw на Linux Mint: подключаем OpenRouter и бесплатные модели</title>
+      <link>https://aikopilka.pp.ua/material/openclaw-linux-mint</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/openclaw-linux-mint</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Ставим OpenClaw на домашний сервер с Linux Mint, подключаем модели через OpenRouter, собираем бесплатную связку на моделях с суффиксом :free и не открываем порты наружу.</description>
+    </item>
+    <item>
+      <title>Jan и другие лёгкие клиенты: ИИ на слабом железе</title>
+      <link>https://aikopilka.pp.ua/material/jan-light-clients</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/jan-light-clients</guid>
+      <pubDate>Tue, 24 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Обзор четырёх лёгких десктоп-клиентов для локальных моделей — Jan, GPT4All, Msty и KoboldCpp — с критериями выбора, сравнительной таблицей и советом, что реально тянет ноутбук с 8 ГБ RAM.</description>
+    </item>
+    <item>
+      <title>Плагины DeepSeek Harness: что стоит ставить, а что рискованно</title>
+      <link>https://aikopilka.pp.ua/material/deepseek-harness-plugins</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/deepseek-harness-plugins</guid>
+      <pubDate>Sun, 22 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Разбор плагинной экосистемы DeepSeek Harness (dsh): как устроена архитектура «всё есть плагин», какие плагины относительно безопасны, а какие создают риски для данных и машины.</description>
+    </item>
+    <item>
+      <title>Claude Code: полный стартовый гайд</title>
+      <link>https://aikopilka.pp.ua/material/claude-code-starter</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/claude-code-starter</guid>
+      <pubDate>Sat, 21 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Устанавливаете Claude Code, авторизуетесь, разбираетесь с командами и режимами разрешений — и агент начинает править код в вашем терминале под контролем. Гайд с командами, настройками permissions и подключением MCP.</description>
+    </item>
+    <item>
+      <title>OpenRouter: бесплатные модели и трюк с $10</title>
+      <link>https://aikopilka.pp.ua/material/openrouter-free-models</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/openrouter-free-models</guid>
+      <pubDate>Fri, 20 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Как бесплатно пользоваться десятками моделей через единый API OpenRouter: лимиты бесплатных моделей, трюк с разовым пополнением и предупреждение о data policy.</description>
+    </item>
+    <item>
+      <title>5 инструментов экономии токенов в Claude Code и Codex</title>
+      <link>https://aikopilka.pp.ua/material/token-saving-tools-claude-codex</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/token-saving-tools-claude-codex</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Практический набор из пяти инструментов и приёмов, чтобы резать расходы на токены в Claude Code и Codex: диагностика контекста, трекер ccusage, компактный CLAUDE.md, prompt caching и роутинг моделей.</description>
+    </item>
+    <item>
+      <title>AI-ревью Python-кода на LangGraph: Ruff + Bandit + LLM-верификатор</title>
+      <link>https://aikopilka.pp.ua/material/langgraph-code-review</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/langgraph-code-review</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Собираем пайплайн код-ревью на LangGraph: git diff, быстрые находки Ruff, безопасность через Bandit и LLM-верификатор, который отбрасывает ложные срабатывания. Рабочий код на Python и объяснение, зачем здесь граф.</description>
+    </item>
+    <item>
+      <title>DeepSeek vs Qwen vs Kimi vs GLM: великое сравнение coding-моделей 2026</title>
+      <link>https://aikopilka.pp.ua/material/deepseek-qwen-kimi-glm-coding</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/deepseek-qwen-kimi-glm-coding</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Все крупные открытые модели конца 2026 года в одной таблице: параметры, лицензии, цены, железо для self-host. Плюс сценарии выбора для личного проекта, стартапа и enterprise.</description>
+    </item>
+    <item>
+      <title>fast.ai: практический deep learning</title>
+      <link>https://aikopilka.pp.ua/material/course-fastai</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-fastai</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор курса Practical Deep Learning for Coders от Jeremy Howard: подход top-down, бесплатный GPU в Colab, активное сообщество и что это даёт программистам.</description>
+    </item>
+    <item>
+      <title>GitHub Student Pack: ИИ-инструменты бесплатно для студентов</title>
+      <link>https://aikopilka.pp.ua/material/github-student-pack</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/github-student-pack</guid>
+      <pubDate>Wed, 18 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Что входит в Student Developer Pack на конец 2026: Copilot для верифицированных студентов, кредиты Azure, JetBrains и другое. Как верифицироваться и что из пака полезно именно для ИИ-разработки.</description>
+    </item>
+    <item>
+      <title>Безопасность агентов: sandbox, лимиты, человек-в-цикле</title>
+      <link>https://aikopilka.pp.ua/material/agent-security</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/agent-security</guid>
+      <pubDate>Tue, 17 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Модель угроз для ИИ-агентов — от prompt injection до зловредных MCP-серверов — и эшелоны защиты: sandbox на Seatbelt и Landlock, allowlist команд, read-only доступ, секреты вне контекста и аудит логов.</description>
+    </item>
+    <item>
+      <title>Whisper локально: расшифровка аудио без облака</title>
+      <link>https://aikopilka.pp.ua/material/whisper-local</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/whisper-local</guid>
+      <pubDate>Mon, 16 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Четыре способа локальной транскрибации — whisper.cpp, faster-whisper, оригинальный Whisper и whisperX — выбор модели под железо, готовые команды и связка с локальной LLM для саммари.</description>
+    </item>
+    <item>
+      <title>Gemini CLI: агент от Google с щедрым бесплатным тарифом</title>
+      <link>https://aikopilka.pp.ua/material/gemini-cli-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/gemini-cli-guide</guid>
+      <pubDate>Sun, 15 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Gemini CLI от Google: установка, лимиты, GEMINI.md и кастомные команды. Важно: с 18 июня 2026 бесплатный тариф переехал в Antigravity CLI — рассказываем, что изменилось и что использовать сейчас.</description>
+    </item>
+    <item>
+      <title>Карта экосистемы: Skills vs MCP vs плагины — когда что использовать</title>
+      <link>https://aikopilka.pp.ua/material/skills-mcp-plugins-map</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/skills-mcp-plugins-map</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Сравнение трёх механизмов расширения CLI-агентов — Skills, MCP и плагинов: что дешевле по токенам, что безопаснее и какую задачу решать каждым механизмом.</description>
+    </item>
+    <item>
+      <title>Реальная цена задачи: считаем стоимость LLM-задачи от и до</title>
+      <link>https://aikopilka.pp.ua/material/task-price-calc</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/task-price-calc</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Методика расчёта стоимости LLM-задачи: токены контекста, итерации агента, кэширование. Три сценария с конкретными цифрами — от простого вопроса до агентного рефакторинга на 15 итераций.</description>
+    </item>
+    <item>
+      <title>Google ML Crash Course и AI Essentials</title>
+      <link>https://aikopilka.pp.ua/material/course-google-ml</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-google-ml</guid>
+      <pubDate>Thu, 12 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор Machine Learning Crash Course от Google: интерактивные уроки с визуализациями, два маршрута — с кодом и без, а также соседние программы Google.</description>
+    </item>
+    <item>
+      <title>Паттерны агентного кодинга: план → diff → ревью → коммит</title>
+      <link>https://aikopilka.pp.ua/material/agent-coding-patterns</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/agent-coding-patterns</guid>
+      <pubDate>Tue, 10 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Методичка по работе с CLI-агентами как профи: планирование в plan mode, малые диффы, трёхслойное ревью, conventional commits, тесты от агента и контракт проекта в AGENTS.md.</description>
+    </item>
+    <item>
+      <title>Nemotron 3, Gemma 4, gpt-oss: бесплатные тяжеловесы</title>
+      <link>https://aikopilka.pp.ua/material/free-heavyweights</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/free-heavyweights</guid>
+      <pubDate>Tue, 10 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Три мощные модели, доступные бесплатно через OpenRouter: рассуждающий Nemotron 3 Ultra с контекстом 1M, многоязычная Gemma 4 и кодовая gpt-oss-20b. Лимиты, сценарии и предупреждение о data policy.</description>
+    </item>
+    <item>
+      <title>Codex CLI с нуля: установка, режимы, sandbox</title>
+      <link>https://aikopilka.pp.ua/material/codex-cli-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/codex-cli-guide</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Открытый CLI-агент OpenAI на Rust: ставим, входим через ChatGPT, разбираем approval policy, режимы sandbox и конфиг config.toml. Сравнение с Claude Code и советы по экономии токенов.</description>
+    </item>
+    <item>
+      <title>FreeLLMAPI: локальная маршрутизация LLM-запросов</title>
+      <link>https://aikopilka.pp.ua/material/freellmapi-local-routing</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/freellmapi-local-routing</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как собрать локальный роутер из бесплатных тиров 87 провайдеров в один OpenAI-совместимый эндпоинт: установка FreeLLMAPI, ключи, стратегии маршрутизации и подключение Claude Code и Codex.</description>
+    </item>
+    <item>
+      <title>Локальный ИИ-стек в Docker: Ollama + Open WebUI + n8n</title>
+      <link>https://aikopilka.pp.ua/material/local-ai-docker-stack</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/local-ai-docker-stack</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Собираем рабочий docker-compose с Ollama, Open WebUI и n8n: GPU passthrough, сеть между контейнерами, обновление образов, бэкап томов и локальный мозг для автоматизаций, который не отправляет данные наружу.</description>
+    </item>
+    <item>
+      <title>GLM 5.3 против Claude Opus: открытый вызов закрытому</title>
+      <link>https://aikopilka.pp.ua/material/glm-vs-claude-opus</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/glm-vs-claude-opus</guid>
+      <pubDate>Fri, 06 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Сравниваем GLM 5.3 и GLM 5.3 Flash с актуальным флагманом Anthropic Claude Opus 5.5: бенчмарки, цена типовой задачи, приватность и экосистема. С честным вердиктом, где открытая модель уже заменяет закрытую.</description>
+    </item>
+    <item>
+      <title>OpenAI Cookbook: учимся на рецептах</title>
+      <link>https://aikopilka.pp.ua/material/course-openai-cookbook</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-openai-cookbook</guid>
+      <pubDate>Fri, 06 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Методика обучения по OpenAI Cookbook: не читать примеры, а воспроизводить их — маршрут из пяти рецептов от structured outputs до агентов.</description>
+    </item>
+    <item>
+      <title>Контекстная инженерия: CLAUDE.md, вложенная память и /compact</title>
+      <link>https://aikopilka.pp.ua/material/context-engineering-claude-md</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/context-engineering-claude-md</guid>
+      <pubDate>Thu, 05 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Как устроена иерархия памяти Claude Code: глобальный и вложенные CLAUDE.md, правило компактности, диагностика /context, сжатие истории /compact и чистый контекст /clear.</description>
+    </item>
+    <item>
+      <title>SWE-agent и SWE-bench: как меряют агентный кодинг</title>
+      <link>https://aikopilka.pp.ua/material/swe-agent-bench</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/swe-agent-bench</guid>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Как устроен SWE-bench, что такое подмножество Verified и метрика percent resolved, почему лидербордам нельзя верить слепо — и как честно оценить собственного агента на своих задачах.</description>
+    </item>
+    <item>
+      <title>DeepSeek V4 и V4.1 Flash: разбор флагмана и его быстрого брата</title>
+      <link>https://aikopilka.pp.ua/material/deepseek-v4-review</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/deepseek-v4-review</guid>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>DeepSeek V4 Pro — открытый флагман на 1,6 трлн параметров под MIT, V4.1 Flash — асимметричная MoE-модель для продакшна. Разбираем архитектуру, цены, скорость и кому что брать.</description>
+    </item>
+    <item>
+      <title>Anthropic Courses: промпт-инжиниринг от создателей Claude</title>
+      <link>https://aikopilka.pp.ua/material/course-anthropic</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-anthropic</guid>
+      <pubDate>Mon, 02 Nov 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор официальных обучающих материалов Anthropic: интерактивные ноутбуки по промптингу и tool use, как проходить и для кого они полезны.</description>
+    </item>
+    <item>
+      <title>Приватный RAG: свои документы + локальная модель</title>
+      <link>https://aikopilka.pp.ua/material/private-rag-local</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/private-rag-local</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Полный стек поиска по своим документам без облака: чанкинг, локальные эмбеддинги через Ollama, ChromaDB, гибридный ретривал с BM25 и рабочий Python-пример целиком.</description>
+    </item>
+    <item>
+      <title>Бенчмарки без иллюзий: SWE-bench, LiveCodeBench, LMArena</title>
+      <link>https://aikopilka.pp.ua/material/benchmarks-literacy</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/benchmarks-literacy</guid>
+      <pubDate>Fri, 30 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Как устроены главные бенчмарки кодинга и что они реально измеряют: SWE-bench, LiveCodeBench, LMArena и сводные индексы. Ловушки контаминации, overfitting и scaffolding — и как читать таблицы, чтобы выбрать модель под себя.</description>
+    </item>
+    <item>
+      <title>Браузерные агенты: Browser Use, Playwright MCP и другие</title>
+      <link>https://aikopilka.pp.ua/material/browser-agents-2026</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/browser-agents-2026</guid>
+      <pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Обзор решений 2026 года для управления браузером силами LLM — browser-use 1.0, Playwright MCP, Stagehand и Puppeteer MCP: сценарии, риски инъекций и капч, сравнительная таблица.</description>
+    </item>
+    <item>
+      <title>Свой сервер vLLM: поднимаем production-инференс</title>
+      <link>https://aikopilka.pp.ua/material/vllm-server-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/vllm-server-guide</guid>
+      <pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Полный гайд по vLLM: установка, OpenAI-совместимый сервер, ключевые флаги запуска, память GPU, Docker, бенчмаркинг и честное сравнение с Ollama.</description>
+    </item>
+    <item>
+      <title>Groq: самый быстрый бесплатный API</title>
+      <link>https://aikopilka.pp.ua/material/groq-free-api</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/groq-free-api</guid>
+      <pubDate>Wed, 28 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Инференс на LPU-чипах Groq: экстремальная скорость генерации на открытых моделях, бесплатный тариф без карты и OpenAI-совместимый API. Лимиты, сценарии и честные ограничения.</description>
+    </item>
+    <item>
+      <title>Qwen Code как агент: установка и настройка</title>
+      <link>https://aikopilka.pp.ua/material/qwen-code-agent-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/qwen-code-agent-guide</guid>
+      <pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Открытый CLI-агент Alibaba на базе Gemini CLI: установка, вход через Qwen Account, субагенты и MCP, кастомные команды. Когда Qwen Code выгоднее Claude Code или Codex.</description>
+    </item>
+    <item>
+      <title>Qwen 3.8: экосистема Alibaba от Max до 27B</title>
+      <link>https://aikopilka.pp.ua/material/qwen-3-review</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/qwen-3-review</guid>
+      <pubDate>Tue, 27 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Обзор семейства Qwen 3.8: флагман Max на 2,4 трлн параметров, компактная 27B для локального запуска и экспериментальная Flash-Next с n-gram LM-головой. Плюс экосистема Qwen Code.</description>
+    </item>
+    <item>
+      <title>MIT 6.100L и другие открытые курсы по Python</title>
+      <link>https://aikopilka.pp.ua/material/course-mit-python</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-mit-python</guid>
+      <pubDate>Mon, 26 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор MIT 6.100L из OpenCourseWare для будущих ИИ-инженеров: программа, материалы и честные альтернативы — CS50P и классический 6.0001.</description>
+    </item>
+    <item>
+      <title>Квантование GGUF, Q4, FP8: как сжатие влияет на качество</title>
+      <link>https://aikopilka.pp.ua/material/quantization-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/quantization-guide</guid>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Разбираем уровни квантования llama.cpp от Q8 до Q2 и IQ-серии, FP8 на серверных GPU и квантование KV-кэша. С таблицей размеров для 27B-модели и методом A/B-теста качества под свою задачу.</description>
+    </item>
+    <item>
+      <title>Выбор GPU для локальных LLM в 2026 году</title>
+      <link>https://aikopilka.pp.ua/material/gpu-for-local-llm</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/gpu-for-local-llm</guid>
+      <pubDate>Thu, 22 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Честная таблица «VRAM — какие модели тянутся», новый расклад из-за компактных MoE-моделей, NVIDIA против AMD ROCm против Mac и разумная стратегия покупки без переплат.</description>
+    </item>
+    <item>
+      <title>Prompt caching: экономия до 90% на повторяющемся контексте</title>
+      <link>https://aikopilka.pp.ua/material/prompt-caching-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/prompt-caching-guide</guid>
+      <pubDate>Wed, 21 Oct 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как работает кэширование промптов у Anthropic, OpenAI, DeepSeek и Kimi, как правильно строить запрос ради кэш-хитов и сколько реально экономит кэш на агентной сессии.</description>
+    </item>
+    <item>
+      <title>MCP-сервер как мозг агента: файлы, браузер, база</title>
+      <link>https://aikopilka.pp.ua/material/mcp-server-as-brain</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/mcp-server-as-brain</guid>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Практическая связка MCP-серверов для кодинг-агента — filesystem, git, fetch, базы данных и Playwright — с конфигурацией для Claude Code, принципами read-only и минимальных прав.</description>
+    </item>
+    <item>
+      <title>CS50 AI: искусственный интеллект по-гарвардски</title>
+      <link>https://aikopilka.pp.ua/material/course-cs50-ai</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-cs50-ai</guid>
+      <pubDate>Tue, 20 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Разбор бесплатного гарвардского курса CS50 AI: семь недель от поиска и логики до нейросетей и NLP, проекты с автопроверкой и как проходить бесплатно.</description>
+    </item>
+    <item>
+      <title>Черновики QA-тестов через Playwright MCP</title>
+      <link>https://aikopilka.pp.ua/material/playwright-mcp-qa</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/playwright-mcp-qa</guid>
+      <pubDate>Mon, 19 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Официальный MCP-сервер Playwright даёт агенту управление браузером — и агент может сам исследовать приложение и генерировать черновики тестов. Подключение, промпт-паттерны, роль человека и борьба с flaky-тестами.</description>
+    </item>
+    <item>
+      <title>Кэширование промптов у провайдеров: сравнение скидок</title>
+      <link>https://aikopilka.pp.ua/material/prompt-caching-comparison</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/prompt-caching-comparison</guid>
+      <pubDate>Mon, 19 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Как устроено кэширование промптов у Anthropic, OpenAI, DeepSeek, Kimi и Google, как спроектировать промпт под кэш и сколько реально экономит кэш на 15-итерационной агентной сессии.</description>
+    </item>
+    <item>
+      <title>Hooks в Claude Code: автоматизация без расхода токенов</title>
+      <link>https://aikopilka.pp.ua/material/claude-code-hooks</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/claude-code-hooks</guid>
+      <pubDate>Thu, 15 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Как настроить hooks в Claude Code: детерминированные shell-команды на события жизненного цикла — автоформат, блокировка опасных команд и уведомления без единого токена.</description>
+    </item>
+    <item>
+      <title>Локальный AI в Obsidian: подключаем модели к заметкам</title>
+      <link>https://aikopilka.pp.ua/material/obsidian-local-ai</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/obsidian-local-ai</guid>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Подключаем Ollama к Obsidian через плагины Copilot и Smart Connections, собираем RAG по собственной базе заметок и получаем ассистента, который читает только ваш второй мозг.</description>
+    </item>
+    <item>
+      <title>GLM 5.x от Z.ai: чем хороши и где подводные камни</title>
+      <link>https://aikopilka.pp.ua/material/glm-5-review</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/glm-5-review</guid>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Обзор линейки GLM 5.2, 5.3 и 5.3 Flash от Z.ai: агентный кодинг, визуальные возможности, цены и интеграция в Claude Code. Плюс подводные камни лицензий и новинка GLM 5.4.</description>
+    </item>
+    <item>
+      <title>Made With ML: продакшн-ML бесплатно</title>
+      <link>https://aikopilka.pp.ua/material/course-madewithml</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-madewithml</guid>
+      <pubDate>Wed, 14 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор открытого курса Goku Mohandas: путь от постановки ML-задачи до продакшна и итераций — данные, разработка, деплой и мониторинг с открытым кодом на GitHub.</description>
+    </item>
+    <item>
+      <title>smolagents от Hugging Face: агентный минимализм</title>
+      <link>https://aikopilka.pp.ua/material/smolagents-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/smolagents-guide</guid>
+      <pubDate>Tue, 13 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>CodeAgent пишет Python вместо JSON-вызовов инструментов: философия code-as-action, свои инструменты через @tool, локальные модели и рабочий агент веб-поиска за десять строк кода.</description>
+    </item>
+    <item>
+      <title>Aider: парное программирование с ИИ в терминале</title>
+      <link>https://aikopilka.pp.ua/material/aider-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/aider-guide</guid>
+      <pubDate>Mon, 12 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Aider — ветеран терминального парного программирования: git-native коммиты, карта репозитория, режимы whole/diff/architect, voice mode и бенчмарк polyglot. Установка, команды и подключение любых моделей.</description>
+    </item>
+    <item>
+      <title>MCP: официальный курс и документация протокола</title>
+      <link>https://aikopilka.pp.ua/material/course-mcp-official</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-mcp-official</guid>
+      <pubDate>Fri, 09 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Как за неделю освоить Model Context Protocol по официальной документации: туториалы для серверов и клиентов, SDK на шести языках и план изучения по дням.</description>
+    </item>
+    <item>
+      <title>Kimi K3: 2,8 трлн параметров от Moonshot</title>
+      <link>https://aikopilka.pp.ua/material/kimi-k3-review</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/kimi-k3-review</guid>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Обзор Kimi K3: крупнейшая открытая MoE-модель 2026 года с контекстом 1M, её сильные стороны в фронтенд-кодинге и длинных сессиях, цены и когда она оправдана против GLM Flash и DeepSeek Flash.</description>
+    </item>
+    <item>
+      <title>MCP и Skills в Qwen Code: полная настройка</title>
+      <link>https://aikopilka.pp.ua/material/qwen-code-mcp-skills-setup</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/qwen-code-mcp-skills-setup</guid>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Как установить открытый CLI-агент Qwen Code, подключить MCP-серверы, настроить систему Skills и кастомные команды — с реальными командами и примерами конфигов.</description>
+    </item>
+    <item>
+      <title>LangGraph: графы состояний для надёжных агентов</title>
+      <link>https://aikopilka.pp.ua/material/langgraph-basics</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/langgraph-basics</guid>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Почему агент — это граф, а не бесконечный цикл: StateGraph, условные переходы, checkpointing, human-in-the-loop через interrupt и визуальная отладка в LangSmith Studio на рабочем примере.</description>
+    </item>
+    <item>
+      <title>Open WebUI: свой ChatGPT на localhost</title>
+      <link>https://aikopilka.pp.ua/material/open-webui-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/open-webui-guide</guid>
+      <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Поднимаем веб-интерфейс уровня ChatGPT для локальных моделей: Docker плюс Ollama, мультипользовательность, RAG по своим документам через #, веб-поиск и пресеты промптов.</description>
+    </item>
+    <item>
+      <title>Cline и Roo Code: агенты в VS Code — честное сравнение</title>
+      <link>https://aikopilka.pp.ua/material/cline-vs-roo-code</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/cline-vs-roo-code</guid>
+      <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Cline против Roo Code: философия, режимы, кастомные режимы, бюджеты и MCP. Плюс главное изменение 2026 года — расширение Roo Code закрыто 15 мая, и его развивает форк ZooCode.</description>
+    </item>
+    <item>
+      <title>Открытые против закрытых моделей: что выбирать в 2026</title>
+      <link>https://aikopilka.pp.ua/material/open-vs-closed-2026</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/open-vs-closed-2026</guid>
+      <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Честное сравнение открытых и закрытых LLM на конец 2026 года: где уже паритет, где закрытые впереди, где открытые выигрывают в десятки раз по цене, и матрица решений по сценариям.</description>
+    </item>
+    <item>
+      <title>Prompt Engineering Guide от DAIR.AI: полный учебник</title>
+      <link>https://aikopilka.pp.ua/material/course-prompt-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-prompt-guide</guid>
+      <pubDate>Mon, 05 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор открытого учебника promptingguide.ai: от zero-shot до chain-of-thought, ReAct и RAG-промптинга, с маршрутом чтения и способом использовать гайд как справочник.</description>
+    </item>
+    <item>
+      <title>Function calling и tool use: полный разбор</title>
+      <link>https://aikopilka.pp.ua/material/function-calling-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/function-calling-guide</guid>
+      <pubDate>Fri, 02 Oct 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Цикл вызова инструментов от определения до финального ответа: JSON Schema для функций, параллельные вызовы, обработка ошибок и таймаутов, лучшие практики описаний — с рабочим кодом на Python и curl.</description>
+    </item>
+    <item>
+      <title>ChatGPT для команд: где искать официальные скидки</title>
+      <link>https://aikopilka.pp.ua/material/chatgpt-business-discounts</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/chatgpt-business-discounts</guid>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Честный разбор экономии на командных тарифах ChatGPT: годовая оплата, программы для образования и некоммерческих организаций и почему промокоды из Telegram — скам.</description>
+    </item>
+    <item>
+      <title>Google AI Studio: Gemini бесплатно с щедрыми лимитами</title>
+      <link>https://aikopilka.pp.ua/material/google-ai-studio-free</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/google-ai-studio-free</guid>
+      <pubDate>Thu, 01 Oct 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Песочница и бесплатный API-ключ для моделей Gemini: кому хватает бесплатного тарифа AI Studio, как устроены лимиты, что учесть в приватности и как перейти на платный режим.</description>
+    </item>
+    <item>
+      <title>Structured Outputs: стабильный JSON от модели</title>
+      <link>https://aikopilka.pp.ua/material/structured-outputs</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/structured-outputs</guid>
+      <pubDate>Wed, 30 Sep 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как получать из LLM гарантированно валидный JSON: strict-режим по JSON Schema у OpenAI, tool use у Anthropic, валидация через zod и pydantic, retry-паттерн и когда строгий вывод не нужен.</description>
+    </item>
+    <item>
+      <title>CrewAI: команда агентов с ролями и задачами</title>
+      <link>https://aikopilka.pp.ua/material/crewai-roles</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/crewai-roles</guid>
+      <pubDate>Tue, 29 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Собираем контент-конвейер «исследователь → писатель → редактор» на CrewAI: теория ролей, задачи с ожидаемым результатом, процессы sequential и hierarchical, свои инструменты и локальные модели через Ollama.</description>
+    </item>
+    <item>
+      <title>Голосовые агенты в Telegram: диктуем задачи, получаем результат</title>
+      <link>https://aikopilka.pp.ua/material/telegram-dictator-beta</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/telegram-dictator-beta</guid>
+      <pubDate>Mon, 28 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Голос в Telegram — самый быстрый способ поставить задачу ИИ-агенту. Собираем своего голосового ассистента на Python: python-telegram-bot, faster-whisper для транскрипции и LLM через Ollama или OpenRouter.</description>
+    </item>
+    <item>
+      <title>LangChain Academy: LangGraph на практике</title>
+      <link>https://aikopilka.pp.ua/material/course-langchain-academy</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-langchain-academy</guid>
+      <pubDate>Mon, 28 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Разбор бесплатной LangChain Academy: курсы по LangGraph с ноутбуками — состояния, память, human-in-the-loop и агентные сценарии руками.</description>
+    </item>
+    <item>
+      <title>LM Studio: локальные модели без командной строки</title>
+      <link>https://aikopilka.pp.ua/material/lm-studio-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/lm-studio-guide</guid>
+      <pubDate>Sat, 26 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Запускаем LLM через графический интерфейс: поиск GGUF-моделей с фильтрами под ваш объём VRAM, чат с настройками и встроенный OpenAI-совместимый сервер для агентов.</description>
+    </item>
+    <item>
+      <title>Анатомия собственного Skill: пишем SKILL.md для Claude Code</title>
+      <link>https://aikopilka.pp.ua/material/write-your-own-skill</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/write-your-own-skill</guid>
+      <pubDate>Thu, 24 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Skills и плагины</category>
+      <description>Как устроен Agent Skill: структура каталога, YAML-фронтматтер, правила описаний и полный рабочий пример скилла для ревью кода.</description>
+    </item>
+    <item>
+      <title>AutoGen (AG2): мультиагентные системы с нуля</title>
+      <link>https://aikopilka.pp.ua/material/autogen-multiagent</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/autogen-multiagent</guid>
+      <pubDate>Tue, 22 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Как устроен мир AutoGen в 2026 году, чем отличаются AG2, AG2 Classic и Microsoft Agent Framework, и как собрать группу агентов «исследователь + кодер + критик» с выполнением кода в Docker.</description>
+    </item>
+    <item>
+      <title>Окна контекста: 128K против 1M — правда и маркетинг</title>
+      <link>https://aikopilka.pp.ua/material/context-windows</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/context-windows</guid>
+      <pubDate>Mon, 21 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Кому реально нужен контекст в миллион токенов, почему большие окна деградируют по качеству и бьют по кошельку, и как управлять контекстом агента, чтобы не платить за свалку.</description>
+    </item>
+    <item>
+      <title>Hugging Face AI Agents Course: бесплатный курс по агентам</title>
+      <link>https://aikopilka.pp.ua/material/course-hf-agents</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-hf-agents</guid>
+      <pubDate>Mon, 21 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Обзор открытого курса Hugging Face по ИИ-агентам: программа от основ ReAct до финального задания с сертификатом, smolagents и другие фреймворки.</description>
+    </item>
+    <item>
+      <title>Лимиты и ретраи: backoff, rate limits, очереди запросов</title>
+      <link>https://aikopilka.pp.ua/material/rate-limits-retries</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/rate-limits-retries</guid>
+      <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как переживать HTTP 429 и 5xx от LLM API: типы лимитов, экспоненциальный backoff с джиттером, Retry-After, токен-бакет на своей стороне и когда переходить на несколько провайдеров.</description>
+    </item>
+    <item>
+      <title>Hostinger: сезонные акции до 37% и честные скидки на хостинг для ИИ-проектов</title>
+      <link>https://aikopilka.pp.ua/material/hostinger-deals</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/hostinger-deals</guid>
+      <pubDate>Thu, 17 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Как легально сэкономить на хостинге для ИИ-проектов у Hostinger: сезонные акции, длинные периоды оплаты, какой VPS под Ollama, n8n и Telegram-ботов и почему купонные промокоды не работают.</description>
+    </item>
+    <item>
+      <title>OpenRouter: маршрутизация моделей и лимиты расходов</title>
+      <link>https://aikopilka.pp.ua/material/openrouter-routing-limits</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/openrouter-routing-limits</guid>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как пользоваться OpenRouter: единый API к сотням моделей, бесплатные варианты :free, лимиты запросов, spend limits на ключах и правила data policy.</description>
+    </item>
+    <item>
+      <title>Cursor и Windsurf против CLI-агентов: что выбрать в 2026</title>
+      <link>https://aikopilka.pp.ua/material/cursor-vs-cli-agents</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/cursor-vs-cli-agents</guid>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Две философии ИИ-кодинга — агент внутри редактора и агент в терминале — на проверенных тарифах, сценариях работы и матрице «кому что подходит».</description>
+    </item>
+    <item>
+      <title>llama.cpp: сердце локального ИИ — сборка и запуск</title>
+      <link>https://aikopilka.pp.ua/material/llama-cpp-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/llama-cpp-guide</guid>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Собираем llama.cpp из исходников с CUDA и Metal, разбираемся с GGUF и квантованием от Q4_K_M до Q8, поднимаем OpenAI-совместимый llama-server и меряем скорость через llama-bench.</description>
+    </item>
+    <item>
+      <title>DeepLearning.AI: короткие бесплатные курсы по агентам и RAG</title>
+      <link>https://aikopilka.pp.ua/material/course-deeplearning-ai</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-deeplearning-ai</guid>
+      <pubDate>Tue, 15 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Как за пару недель пройти серию коротких курсов DeepLearning.AI: маршрут от промптинга до агентных систем и RAG, с сертификатами и без оплаты.</description>
+    </item>
+    <item>
+      <title>OpenHands: автономный агент-разработчик в Docker</title>
+      <link>https://aikopilka.pp.ua/material/openhands-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/openhands-guide</guid>
+      <pubDate>Mon, 14 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>OpenHands (бывший OpenDevin) — самоорганизующийся агент в песочнице: запуск через Docker или npm, любая модель через LiteLLM, сценарий issue → fix → pull request и готовые автоматизации в Agent Canvas.</description>
+    </item>
+    <item>
+      <title>NVIDIA NIM: бесплатные API-эндпоинты для разработчиков</title>
+      <link>https://aikopilka.pp.ua/material/nvidia-nim-free</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/nvidia-nim-free</guid>
+      <pubDate>Mon, 14 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Каталог build.nvidia.com даёт бесплатный доступ к десяткам открытых моделей через OpenAI-совместимый API. Лимиты бесплатного режима, быстрый старт и честные ограничения для продакшена.</description>
+    </item>
+    <item>
+      <title>Видеокурс: Ollama и локальные агенты</title>
+      <link>https://aikopilka.pp.ua/material/course-ollama-agents</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-ollama-agents</guid>
+      <pubDate>Thu, 10 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Мини-курс из шести модулей с заданиями и командами: установка Ollama, выбор модели под железо, REST API, Open WebUI и свой агент без облака.</description>
+    </item>
+    <item>
+      <title>AI-инбокс: настраиваем фильтрацию почты агентом</title>
+      <link>https://aikopilka.pp.ua/material/qwen-work-ai-inbox</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/qwen-work-ai-inbox</guid>
+      <pubDate>Wed, 09 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Кейс на открытых инструментах: Gmail API, дешёвая LLM-классификация и правила — автоматические метки, ежедневный дайджест и черновики ответов вместо ручной сортировки почты.</description>
+    </item>
+    <item>
+      <title>Read-only MCP-сервер на ASP.NET Core</title>
+      <link>https://aikopilka.pp.ua/material/mcp-server-aspnet</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/mcp-server-aspnet</guid>
+      <pubDate>Wed, 09 Sep 2026 09:00:00 GMT</pubDate>
+      <category>API</category>
+      <description>Как собрать MCP-сервер на C# с официальным SDK ModelContextProtocol.AspNetCore: инструменты через атрибуты, принцип только чтение, Streamable HTTP и подключение к Claude Code, Codex и Qwen Code.</description>
+    </item>
+    <item>
+      <title>Nod + n8n: автоматизация Gmail и Telegram</title>
+      <link>https://aikopilka.pp.ua/material/nod-n8n-gmail-telegram</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/nod-n8n-gmail-telegram</guid>
+      <pubDate>Tue, 08 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Nod — открытый персональный агент от команды n8n, который читает Gmail, отвечает в Telegram и собирает workflows в вашем n8n по одной фразе в чате. Установка, подключение Gmail и Telegram, сценарий AI-инбокса.</description>
+    </item>
+    <item>
+      <title>MoE на пальцах: почему модель на 1,6 трлн параметров стоит как 49 млрд</title>
+      <link>https://aikopilka.pp.ua/material/moe-explained</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/moe-explained</guid>
+      <pubDate>Tue, 08 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Модели</category>
+      <description>Как устроен mixture-of-experts без математики: маршрутизатор, эксперты, активные против тотальных параметров, и что это значит для цены API и памяти при self-host.</description>
+    </item>
+    <item>
+      <title>Apify: бесплатный тариф и стартовые кредиты</title>
+      <link>https://aikopilka.pp.ua/material/apify-free-tier</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/apify-free-tier</guid>
+      <pubDate>Tue, 08 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Промокоды и скидки</category>
+      <description>Как бесплатно собирать данные для ИИ-агентов на Apify: ежемесячные кредиты бесплатного тарифа, маркетплейс Actors и когда бесплатного хватает, а когда нет.</description>
+    </item>
+    <item>
+      <title>Ollama: от установки до API за один вечер</title>
+      <link>https://aikopilka.pp.ua/material/ollama-guide</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/ollama-guide</guid>
+      <pubDate>Fri, 04 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Локальный AI</category>
+      <description>Ставим Ollama, разбираемся с тегами моделей и квантованием, пишем свой Modelfile и подключаемся к REST API и OpenAI-совместимому эндпоинту. В конце — честный ответ, когда вместо Ollama нужен vLLM.</description>
+    </item>
+    <item>
+      <title>Кейсы ChatGPT Work: отчёты из CSV без кода</title>
+      <link>https://aikopilka.pp.ua/material/chatgpt-work-csv-reports</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/chatgpt-work-csv-reports</guid>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Агенты</category>
+      <description>Практические кейсы бизнес-аналитики в ChatGPT — загрузка CSV, анализ продаж, автогенерация отчётов, три готовых шаблона промптов и честные ограничения по размеру файлов и приватности.</description>
+    </item>
+    <item>
+      <title>Видеокурс: агентный кодинг на открытых моделях с нуля</title>
+      <link>https://aikopilka.pp.ua/material/course-dsh</link>
+      <guid isPermaLink="true">https://aikopilka.pp.ua/material/course-dsh</guid>
+      <pubDate>Thu, 03 Sep 2026 09:00:00 GMT</pubDate>
+      <category>Курсы</category>
+      <description>Готовый маршрут из проверенных бесплатных видео и официальной документации: от локальной модели до агента с инструментами и MCP за две недели вечеров.</description>
+    </item>
+  </channel>
+</rss>
