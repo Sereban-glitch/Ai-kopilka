@@ -1,15 +1,22 @@
 'use client'
 
+import { useMemo } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
-import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
-import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism'
 import type { ReactNode } from 'react'
+import { CodeBlock } from './code-block'
+import {
+  buildHeadingAnchors,
+  slugifyHeading,
+} from '@/lib/heading-anchors'
 
 /**
  * Рендер markdown-тела материала.
  * Поддерживает подмножество из src/content/FORMAT.md:
  * ## ### заголовки, списки, таблицы GFM, код-блоки с языком, ссылки, цитаты.
+ *
+ * Апгрейд: у ## и ### появляются id-якоря (для оглавления),
+ * у код-блоков — кнопка «копировать».
  */
 
 interface CodeProps {
@@ -17,7 +24,38 @@ interface CodeProps {
   children?: ReactNode
 }
 
+type HastLike = { position?: { start?: { line?: number } } }
+
+/** Текст из React-детей — для запасного id, если позиция узла недоступна */
+function nodeText(children: ReactNode): string {
+  if (typeof children === 'string') return children
+  if (typeof children === 'number') return String(children)
+  if (Array.isArray(children)) return children.map(nodeText).join('')
+  if (children && typeof children === 'object' && 'props' in children) {
+    return nodeText(
+      (children as { props?: { children?: ReactNode } }).props?.children
+    )
+  }
+  return ''
+}
+
 export function Markdown({ content }: { content: string }) {
+  // id-якоря считаются из исходных строк — тот же алгоритм, что в Toc
+  const anchorByLine = useMemo(() => {
+    const map = new Map<number, string>()
+    for (const h of buildHeadingAnchors(content)) map.set(h.line, h.id)
+    return map
+  }, [content])
+
+  function headingId(
+    node: unknown,
+    children: ReactNode
+  ): string | undefined {
+    const line = (node as HastLike | null)?.position?.start?.line
+    const byLine = line != null ? anchorByLine.get(line) : undefined
+    return byLine || slugifyHeading(nodeText(children)) || undefined
+  }
+
   return (
     <div className="markdown-body text-[15px]">
       <ReactMarkdown
@@ -28,32 +66,7 @@ export function Markdown({ content }: { content: string }) {
             const match = /language-(\w+)/.exec(className || '')
             const text = String(children ?? '').replace(/\n$/, '')
             if (match) {
-              return (
-                <div className="my-5 overflow-hidden rounded-lg border border-border bg-[#0d1117]">
-                  <div className="flex items-center justify-between border-b border-border/50 px-4 py-1.5">
-                    <span className="font-mono text-[11px] uppercase tracking-widest text-zinc-500">
-                      {match[1]}
-                    </span>
-                    <span className="flex gap-1.5">
-                      <span className="h-2 w-2 rounded-full bg-zinc-700" />
-                      <span className="h-2 w-2 rounded-full bg-zinc-700" />
-                      <span className="h-2 w-2 rounded-full bg-emerald-500/50" />
-                    </span>
-                  </div>
-                  <SyntaxHighlighter
-                    language={match[1]}
-                    style={vscDarkPlus}
-                    customStyle={{
-                      margin: 0,
-                      background: 'transparent',
-                      fontSize: '13px',
-                      padding: '16px',
-                    }}
-                  >
-                    {text}
-                  </SyntaxHighlighter>
-                </div>
-              )
+              return <CodeBlock language={match[1]} code={text} />
             }
             return (
               <code className="rounded bg-emerald-500/10 px-1.5 py-0.5 font-mono text-[0.85em] text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300">
@@ -61,13 +74,19 @@ export function Markdown({ content }: { content: string }) {
               </code>
             )
           },
-          h2: ({ children }) => (
-            <h2 className="mt-10 mb-4 border-b border-border/70 pb-2 text-xl font-semibold tracking-tight text-foreground">
+          h2: ({ children, node }) => (
+            <h2
+              id={headingId(node, children)}
+              className="mt-10 mb-4 scroll-mt-24 border-b border-border/70 pb-2 text-xl font-semibold tracking-tight text-foreground"
+            >
               {children}
             </h2>
           ),
-          h3: ({ children }) => (
-            <h3 className="mt-8 mb-3 text-lg font-semibold tracking-tight text-foreground">
+          h3: ({ children, node }) => (
+            <h3
+              id={headingId(node, children)}
+              className="mt-8 mb-3 scroll-mt-24 text-lg font-semibold tracking-tight text-foreground"
+            >
               {children}
             </h3>
           ),

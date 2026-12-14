@@ -17,6 +17,7 @@ import { Footer } from '@/components/catalog/footer'
 import { Markdown } from '@/components/catalog/markdown'
 import { MaterialCard } from '@/components/catalog/material-card'
 import { ArticleActions } from '@/components/catalog/article-actions'
+import { Toc } from '@/components/catalog/toc'
 
 export const dynamic = 'force-static'
 
@@ -240,6 +241,8 @@ export default async function MaterialPage({
             открыт · <span className="text-emerald-400">цена:</span> 0 ₽ ·{' '}
             <span className="text-emerald-400">размытие:</span> отсутствует
           </div>
+
+          <Toc content={material.content} />
 
           <Markdown content={material.content} />
 

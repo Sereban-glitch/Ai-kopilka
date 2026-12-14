@@ -26,21 +26,28 @@ export async function generateMetadata({
   const cat = getCategory(slug)
   if (!cat) return { title: `Раздел не найден — ${SITE_NAME}` }
 
+  // SEO-пилот: seoTitle/seoDescription раздела меняют только
+  // title/description страницы; URL и canonical не меняются.
+  const title = `${cat.seoTitle ?? cat.label} — ${SITE_NAME}`
+  const description =
+    cat.seoDescription ??
+    `${cat.tagline}. Бесплатные практические материалы с примерами и первоисточниками.`
+
   return {
-    title: `${cat.label} — ${SITE_NAME}`,
-    description: `${cat.tagline}. Бесплатные практические материалы с примерами и первоисточниками.`,
+    title,
+    description,
     alternates: { canonical: `/category/${cat.id}` },
     openGraph: {
-      title: `${cat.label} — ${SITE_NAME}`,
-      description: cat.tagline,
+      title,
+      description: cat.seoDescription ?? cat.tagline,
       url: `${SITE_URL}/category/${cat.id}`,
       type: 'website',
       images: ['/og-default.png'],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${cat.label} — ${SITE_NAME}`,
-      description: cat.tagline,
+      title,
+      description: cat.seoDescription ?? cat.tagline,
       images: ['/og-default.png'],
     },
   }
@@ -76,6 +83,13 @@ export default async function CategoryPage({
     rows.map((r) => ({ ...r, tags: parseTags(r.tags) }))
   )
   const Icon = CATEGORY_ICONS[cat.id]
+
+  // «С чего начать»: только в разделах с явным списком starters (SEO-пилот «Курсов»).
+  // Материалы задаются вручную в categories.ts — новичок сразу видит вход в тему.
+  const starters = (cat.starters ?? []).flatMap((slug) => {
+    const found = items.find((m) => m.slug === slug)
+    return found ? [found] : []
+  })
 
   return (
     <div className="flex min-h-screen flex-col bg-background">
@@ -124,6 +138,46 @@ export default async function CategoryPage({
               {plural(items.length, ['материал', 'материала', 'материалов'])}
             </span>
           </header>
+
+          {cat.intro ? (
+            <p className="mb-8 max-w-3xl text-[15px] leading-7 text-muted-foreground">
+              {cat.intro}
+            </p>
+          ) : null}
+
+          {starters.length > 0 ? (
+            <section
+              aria-label="С чего начать"
+              className="mb-8 rounded-xl border border-border/70 bg-card/40 px-4 py-4"
+            >
+              <p className="mb-3 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
+                с чего начать
+              </p>
+              <ol className="space-y-2.5">
+                {starters.map((m, i) => (
+                  <li key={m.slug} className="flex items-baseline gap-3">
+                    <span
+                      className="font-mono text-xs text-emerald-400"
+                      aria-hidden="true"
+                    >
+                      0{i + 1}
+                    </span>
+                    <span className="min-w-0">
+                      <Link
+                        href={`/material/${m.slug}`}
+                        className="text-sm font-medium text-foreground transition hover:text-emerald-400"
+                      >
+                        {m.title}
+                      </Link>
+                      <span className="ml-2 font-mono text-[11px] text-muted-foreground">
+                        {m.readingTime} мин
+                      </span>
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          ) : null}
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {items.map((m) => (
