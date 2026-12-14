@@ -2,6 +2,8 @@ import type { MaterialFull } from './material-types'
 
 export const SITE_URL = 'https://aikopilka.pp.ua'
 export const SITE_NAME = 'AI Копилка'
+/** Публичный репозиторий исходников сайта (обратная связь, issues) */
+export const GITHUB_REPO_URL = 'https://github.com/Sereban-glitch/Ai-kopilka'
 
 export interface FaqItem {
   question: string

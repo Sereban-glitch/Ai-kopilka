@@ -8,6 +8,7 @@ import { CatalogSections } from './sections'
 import { SearchResults } from './search-results'
 import { MaterialView } from './material-view'
 import { Manifesto } from './manifesto'
+import { FreshMaterials } from './fresh'
 import { Footer } from './footer'
 import { CATEGORIES } from '@/lib/categories'
 import { STATIC_MODE, staticSearch } from '@/lib/static-catalog'
@@ -211,12 +212,15 @@ export function CatalogApp({ materials }: CatalogAppProps) {
       ) : (
         <main className="flex-1">
           {category === 'all' ? (
-            <Hero
-              totalMaterials={materials.length}
-              totalCategories={CATEGORIES.length}
-              totalWords={totalWords}
-              totalHours={totalHours}
-            />
+            <>
+              <Hero
+                totalMaterials={materials.length}
+                totalCategories={CATEGORIES.length}
+                totalWords={totalWords}
+                totalHours={totalHours}
+              />
+              <FreshMaterials materials={materials} />
+            </>
           ) : (
             <div className="h-8" />
           )}

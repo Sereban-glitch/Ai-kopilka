@@ -18,6 +18,7 @@ import { Markdown } from '@/components/catalog/markdown'
 import { MaterialCard } from '@/components/catalog/material-card'
 import { ArticleActions } from '@/components/catalog/article-actions'
 import { Toc } from '@/components/catalog/toc'
+import { FeedbackBlock } from '@/components/catalog/feedback-block'
 
 export const dynamic = 'force-static'
 
@@ -251,6 +252,8 @@ export default async function MaterialPage({
             обновлено {formatDateRu(material.dateAdded)} · распространяется по CC
             BY 4.0
           </p>
+
+          <FeedbackBlock slug={material.slug} />
 
           {scoredRelated.length > 0 ? (
             <section aria-label="Читайте также" className="mt-12">

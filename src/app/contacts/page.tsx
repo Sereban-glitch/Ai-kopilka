@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { Mail, Clock, ShieldCheck } from 'lucide-react'
+import { Mail, Clock, ShieldCheck, Github } from 'lucide-react'
+import { GITHUB_REPO_URL } from '@/lib/seo'
 
 export const metadata: Metadata = {
   title: 'Контакты — AI Копилка',
@@ -44,6 +45,48 @@ export default function ContactsPage() {
         >
           {EMAIL}
         </a>
+      </div>
+
+      <div className="mt-4 rounded-2xl border border-border/70 bg-card/50 p-6">
+        <div className="flex items-center gap-2.5">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-500/40 bg-emerald-500/10 text-emerald-400">
+            <Github className="h-4 w-4" />
+          </span>
+          <span className="font-semibold text-foreground">
+            Исходники и обратная связь
+          </span>
+        </div>
+        <p className="mt-3 text-sm leading-6 text-muted-foreground">
+          Исходники и материалы каталога доступны в публичном репозитории.
+          Об ошибках можно написать редакции или сообщить на GitHub.
+          Обращения на GitHub публичны и требуют аккаунта.
+        </p>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <a
+            href={GITHUB_REPO_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 font-mono text-xs text-muted-foreground transition hover:border-emerald-500/50 hover:text-foreground"
+          >
+            github.com/Sereban-glitch/Ai-kopilka
+          </a>
+          <a
+            href={`${GITHUB_REPO_URL}/issues/new?template=bug.md`}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 font-mono text-xs text-muted-foreground transition hover:border-emerald-500/50 hover:text-foreground"
+          >
+            Сообщить об ошибке
+          </a>
+          <a
+            href={`${GITHUB_REPO_URL}/issues/new?template=suggest.md`}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-lg border border-border bg-card px-3.5 py-2 font-mono text-xs text-muted-foreground transition hover:border-emerald-500/50 hover:text-foreground"
+          >
+            Предложить материал
+          </a>
+        </div>
       </div>
 
       <div className="mt-8 space-y-5 leading-7 text-muted-foreground">
